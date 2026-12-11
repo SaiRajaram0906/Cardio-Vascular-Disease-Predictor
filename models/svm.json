@@ -1,0 +1,1 @@
+{"name": "SVM", "file": "svm", "scaled": true, "recall": 0.5065714285714286, "accuracy": 0.4982857142857143, "precision": 0.49831365935919053, "f1": 0.5024086143383395, "auc": null, "cm": [[3430, 3570], [3454, 3546]], "roc": null, "importance": null}
